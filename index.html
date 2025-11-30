@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aray Beauty</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="bg-white">
+
+
+    <header class="w-full bg-white shadow-sm sticky top-0 z-20">
+        <div class="max-w-6xl mx-auto flex items-center justify-between px-4 sm:px-6 py-4">
+
+
+            <h1 class="text-xl sm:text-2xl font-bold tracking-tight">
+                Aray <span class="text-pink-600">Beauty</span>
+            </h1>
+
+
+            <nav class="hidden md:flex gap-6 lg:gap-8 text-gray-700 text-sm font-medium">
+                <a href="#" class="hover:text-pink-600">Shop All</a>
+                <a href="#" class="hover:text-pink-600">Makeup</a>
+                <a href="#" class="hover:text-pink-600">Skin Care</a>
+                <a href="#" class="hover:text-pink-600">Hair Care</a>
+                <a href="#" class="hover:text-pink-600">About</a>
+                <a href="#" class="hover:text-pink-600">Contact</a>
+            </nav>
+
+
+            <div class="flex items-center gap-3 text-gray-700">
+                <div class="hidden sm:flex items-center gap-3">
+                    <span class="cursor-pointer text-lg">👤</span>
+                    <span class="cursor-pointer text-lg">🛒</span>
+                    <span class="font-semibold text-xs sm:text-sm">$0.00</span>
+                </div>
+
+                <button id="menu-toggle" class="md:hidden inline-flex items-center justify-center p-2 rounded hover:bg-gray-100">
+                    <span class="sr-only">Toggle menu</span>
+                    
+                    <div class="space-y-1">
+                        <span class="block w-5 h-[2px] bg-gray-800"></span>
+                        <span class="block w-5 h-[2px] bg-gray-800"></span>
+                        <span class="block w-5 h-[2px] bg-gray-800"></span>
+                    </div>
+                </button>
+            </div>
+        </div>
+
+
+        <div id="mobile-menu" class="md:hidden hidden border-t border-gray-100 bg-white">
+            <div class="max-w-6xl mx-auto px-4 py-4 space-y-3 text-gray-800 text-sm">
+                <a href="#" class="block hover:text-pink-600">Shop All</a>
+                <a href="#" class="block hover:text-pink-600">Makeup</a>
+                <a href="#" class="block hover:text-pink-600">Skin Care</a>
+                <a href="#" class="block hover:text-pink-600">Hair Care</a>
+                <a href="#" class="block hover:text-pink-600">About</a>
+                <a href="#" class="block hover:text-pink-600">Contact</a>
+
+                <div class="flex items-center gap-3 pt-3 border-t border-gray-100">
+                    <span class="cursor-pointer text-lg">👤</span>
+                    <span class="cursor-pointer text-lg">🛒</span>
+                    <span class="font-semibold text-sm">$0.00</span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="w-full bg-pink-100">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-20 grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+
+            <div>
+                <p class="text-xs tracking-[0.25em] text-gray-600 mb-3 md:mb-4 uppercase">
+                    New in Town
+                </p>
+
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-semibold text-gray-900 leading-tight mb-4 md:mb-6">
+                    The New Beauty<br>Collection by Aray
+                </h2>
+
+                <p class="text-gray-700 text-sm sm:text-base md:text-lg mb-6 md:mb-8 max-w-md">
+                    This new Aray beauty collection brings the most exciting skincare and makeup essentials to refresh your daily routine.
+                </p>
+
+                <button class="bg-white px-6 sm:px-7 py-2.5 sm:py-3 text-sm font-semibold tracking-wide rounded shadow-md hover:bg-gray-100">
+                    SHOP NOW
+                </button>
+            </div>
+
+
+            <div class="flex justify-center md:justify-end">
+                <img src="./images/534.jpg" alt="Aray beauty products" class="w-full max-w-xs sm:max-w-sm md:max-w-md rounded-lg shadow-xl">
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-14 md:py-16">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-8 md:mb-10 text-center md:text-left">Shop by Category</h2>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+
+
+            <div class="rounded-xl overflow-hidden shadow hover:shadow-xl transition">
+                <img src="./images/1.jpg" class="w-full h-56 sm:h-64 object-cover" alt="Makeup">
+                <div class="p-5 text-center">
+                    <h3 class="text-lg font-semibold">Makeup</h3>
+                </div>
+            </div>
+
+
+            <div class="rounded-xl overflow-hidden shadow hover:shadow-xl transition">
+                <img src="./images/2.jpg" class="w-full h-56 sm:h-64 object-cover" alt="Skin Care">
+                <div class="p-5 text-center">
+                    <h3 class="text-lg font-semibold">Skin Care</h3>
+                </div>
+            </div>
+
+
+            <div class="rounded-xl overflow-hidden shadow hover:shadow-xl transition">
+                <img src="./images/12.jpg" class="w-full h-56 sm:h-64 object-cover" alt="Hair Care">
+                <div class="p-5 text-center">
+                    <h3 class="text-lg font-semibold">Hair Care</h3>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section class="max-w-6xl mx-auto px-4 sm:px-6 py-16 md:py-20">
+        <h3 class="text-2xl md:text-3xl font-semibold mb-10 md:mb-12 text-center">Featured Products</h3>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-10 md:gap-12">
+
+
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-6 flex flex-col items-center text-center">
+                <img src="./images/11.png" class="w-full h-48 sm:h-56 object-cover rounded-xl mb-6" alt="Glow Booster Serum">
+                <p class="text-sm text-gray-500 mb-1">Serum</p>
+                <p class="font-semibold text-lg mb-1">Glow Booster</p>
+                <p class="text-pink-600 font-bold mb-4">$24.99</p>
+                <button class="px-5 py-2 border border-pink-500 text-pink-600 rounded-full hover:bg-pink-50 transition text-sm">
+                    Add to cart
+                </button>
+            </div>
+
+
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-6 flex flex-col items-center text-center">
+                <img src="./images/13.jpg" class="w-full h-48 sm:h-56 object-cover rounded-xl mb-6" alt="Hydra Soft Cream">
+                <p class="text-sm text-gray-500 mb-1">Cream</p>
+                <p class="font-semibold text-lg mb-1">Hydra Soft</p>
+                <p class="text-pink-600 font-bold mb-4">$29.99</p>
+                <button class="px-5 py-2 border border-pink-500 text-pink-600 rounded-full hover:bg-pink-50 transition text-sm">
+                    Add to cart
+                </button>
+            </div>
+
+
+            <div class="bg-white rounded-2xl shadow-lg hover:shadow-2xl transition p-6 flex flex-col items-center text-center">
+                <img src="./images/22.jpg" class="w-full h-48 sm:h-56 object-cover rounded-xl mb-6" alt="Night Repair Mask">
+                <p class="text-sm text-gray-500 mb-1">Mask</p>
+                <p class="font-semibold text-lg mb-1">Night Repair</p>
+                <p class="text-pink-600 font-bold mb-4">$19.99</p>
+                <button class="px-5 py-2 border border-pink-500 text-pink-600 rounded-full hover:bg-pink-50 transition text-sm">
+                    Add to cart
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <footer class="bg-gray-900 text-gray-300 mt-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 md:py-14 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-10 md:gap-12">
+
+
+            <div>
+                <h3 class="text-2xl font-bold mb-4">
+                    Aray <span class="text-pink-500">Beauty</span>
+                </h3>
+                <p class="text-gray-400 text-sm leading-6">
+                    Premium beauty products created with love and care. Glow. Shine. Be yourself.
+                </p>
+            </div>
+
+
+            <div>
+                <h4 class="font-semibold text-white mb-4">Shop</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-pink-400">Makeup</a></li>
+                    <li><a href="#" class="hover:text-pink-400">Skin Care</a></li>
+                    <li><a href="#" class="hover:text-pink-400">Hair Care</a></li>
+                    <li><a href="#" class="hover:text-pink-400">All Products</a></li>
+                </ul>
+            </div>
+
+
+            <div>
+                <h4 class="font-semibold text-white mb-4">Company</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="#" class="hover:text-pink-400">About Us</a></li>
+                    <li><a href="#" class="hover:text-pink-400">Contact</a></li>
+                    <li><a href="#" class="hover:text-pink-400">Shipping Info</a></li>
+                    <li><a href="#" class="hover:text-pink-400">Privacy Policy</a></li>
+                </ul>
+            </div>
+
+
+            <div>
+                <h4 class="font-semibold text-white mb-4">Follow Us</h4>
+                <div class="flex gap-4 text-xl">
+                    <a href="#" class="hover:text-pink-400">📸</a>
+                    <a href="#" class="hover:text-pink-400">🎵</a>
+                    <a href="#" class="hover:text-pink-400">💬</a>
+                    <a href="#" class="hover:text-pink-400">🌐</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="border-t border-gray-700 py-4 text-center text-xs sm:text-sm text-gray-500">
+            © 2025 Aray Beauty. All rights reserved.
+        </div>
+    </footer>
+
+
+    <script>
+        const menuToggle = document.getElementById('menu-toggle');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        if (menuToggle && mobileMenu) {
+            menuToggle.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+
+</body>
+
+</html>
